@@ -103,7 +103,7 @@ pub(crate) fn agent() -> ureq::Agent {
         .user_agent(concat!(
             "rosie-inkboy/",
             env!("CARGO_PKG_VERSION"),
-            " (+https://github.com/tahuffman1s/rosie-apps)"
+            " (+https://github.com/tahuffman1s/rosie-inkboy)"
         ))
         .timeout_connect(Duration::from_secs(10))
         .timeout(Duration::from_secs(40))

@@ -1,9 +1,9 @@
 [package]
 name = "inkboy-gb"
 version = "0.9.9"
-edition.workspace = true
-license.workspace = true
-repository.workspace = true
+edition = "2021"
+license = "AGPL-3.0-or-later"
+repository = "https://github.com/tahuffman1s/rosie-inkboy"
 description = "Inkboy's Game Boy and Game Boy Color core: no front end, no dependencies"
 
 [lib]

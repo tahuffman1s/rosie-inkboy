@@ -590,16 +590,16 @@ Nothing here has run on the PB970. In particular:
 
 | | |
 |---|---|
-| ![Switching on](../../docs/screenshots/inkboy-boot.png) | ![The shelf of games](../../docs/screenshots/inkboy-shelf.png) |
-| ![Playing, picture standing still](../../docs/screenshots/inkboy-play.png) | ![The menu of a paused game](../../docs/screenshots/inkboy-menu.png) |
-| ![Going back with the rewind](../../docs/screenshots/inkboy-rewind.png) | ![Loading a file](../../docs/screenshots/inkboy-load.png) |
-| ![What is known about a game](../../docs/screenshots/inkboy-info.png) | ![The options](../../docs/screenshots/inkboy-options.png) |
-| ![A game's cheats](../../docs/screenshots/inkboy-cheats.png) | ![A game's achievements](../../docs/screenshots/inkboy-achievements.png) |
-| ![An achievement earned](../../docs/screenshots/inkboy-popup.png) | ![Logging in to RetroAchievements with a phone](../../docs/screenshots/inkboy-phone.png) |
-| ![Logging in on the reader](../../docs/screenshots/inkboy-login.png) | ![Saving in a file](../../docs/screenshots/inkboy-save.png) |
-| ![The first start's questions](../../docs/screenshots/inkboy-hello.png) | ![The player card](../../docs/screenshots/inkboy-card.png) |
-| ![The album](../../docs/screenshots/inkboy-album.png) | ![The poster of a sleeping reader](../../docs/screenshots/inkboy-poster.png) |
-| ![A slow game asked about](../../docs/screenshots/inkboy-notice.png) | ![A frame around a sharp picture](../../docs/screenshots/inkboy-advance-frame.png) |
+| ![Switching on](docs/screenshots/inkboy-boot.png) | ![The shelf of games](docs/screenshots/inkboy-shelf.png) |
+| ![Playing, picture standing still](docs/screenshots/inkboy-play.png) | ![The menu of a paused game](docs/screenshots/inkboy-menu.png) |
+| ![Going back with the rewind](docs/screenshots/inkboy-rewind.png) | ![Loading a file](docs/screenshots/inkboy-load.png) |
+| ![What is known about a game](docs/screenshots/inkboy-info.png) | ![The options](docs/screenshots/inkboy-options.png) |
+| ![A game's cheats](docs/screenshots/inkboy-cheats.png) | ![A game's achievements](docs/screenshots/inkboy-achievements.png) |
+| ![An achievement earned](docs/screenshots/inkboy-popup.png) | ![Logging in to RetroAchievements with a phone](docs/screenshots/inkboy-phone.png) |
+| ![Logging in on the reader](docs/screenshots/inkboy-login.png) | ![Saving in a file](docs/screenshots/inkboy-save.png) |
+| ![The first start's questions](docs/screenshots/inkboy-hello.png) | ![The player card](docs/screenshots/inkboy-card.png) |
+| ![The album](docs/screenshots/inkboy-album.png) | ![The poster of a sleeping reader](docs/screenshots/inkboy-poster.png) |
+| ![A slow game asked about](docs/screenshots/inkboy-notice.png) | ![A frame around a sharp picture](docs/screenshots/inkboy-advance-frame.png) |
 
 Also in `docs/screenshots`: `inkboy-start` (a game starting), `inkboy-moving`, `inkboy-restart`,
 `inkboy-options-buttons`, `inkboy-options-console`, `inkboy-options-workshop`,
@@ -614,7 +614,7 @@ To draw them again:
 
 ```
 ROSIE_PLATFORM=sim ROSIE_SIM_ROOT=/tmp/inkboy ROSIE_APP_DATA=/tmp/inkboy/data \
-ROSIE_BOOKS=/tmp/inkboy/books INKBOY_DEMO=shelf ROSIE_SIM_SCRIPT=apps/inkboy/sim/shelf.txt \
+ROSIE_BOOKS=/tmp/inkboy/books INKBOY_DEMO=shelf ROSIE_SIM_SCRIPT=sim/shelf.txt \
 ROSIE_SIM_OUT=docs/screenshots/inkboy-shelf.png cargo run -p rosie-inkboy
 ```
 
@@ -653,3 +653,10 @@ changed; they have been tried in the sim only, not on the panel.
   later, a panel at 10 °C or warmer) the moving picture is sent in it, each dot driven
   straight to where it should be, in half the fast mode's time. On any other system it
   changes nothing. OFF: always the fast mode. It does not apply with MOVING IN: 4 GREYS.
+
+## Releases
+
+A push to `main` with a new version in `app.toml` (and the same in `Cargo.toml`) is tested, built and
+released here as `v<version>` by the workflow all of Rosie's apps share
+([rosie-apps](https://github.com/tahuffman1s/rosie-apps), `app.yml`). Rosie's store, whose signed
+index rosie-apps keeps, takes the latest release from here.
