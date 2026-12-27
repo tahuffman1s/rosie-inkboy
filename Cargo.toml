@@ -1,6 +1,6 @@
 [package]
 name = "rosie-inkboy"
-version = "0.10.62"
+version = "0.10.63"
 edition = "2021"
 license = "AGPL-3.0-or-later"
 repository = "https://github.com/tahuffman1s/rosie-inkboy"
@@ -15,9 +15,9 @@ name = "inkboy"
 path = "src/main.rs"
 
 [dependencies]
-rosie-app = { git = "https://github.com/tahuffman1s/rosie-sdk", rev = "2141b4f5381c" }
-tusche = { git = "https://github.com/tahuffman1s/tusche", rev = "217ca3f" }
-tusche-rosie = { git = "https://github.com/tahuffman1s/rosie-sdk", rev = "2141b4f5381c" }
+rosie-app = { git = "https://github.com/tahuffman1s/rosie-sdk", rev = "c18d6b656720" }
+tusche = { git = "https://github.com/tahuffman1s/tusche", rev = "7ba0bb3" }
+tusche-rosie = { git = "https://github.com/tahuffman1s/rosie-sdk", rev = "c18d6b656720" }
 serde = { version = "1", features = ["derive"] }
 serde_json = "1"
 # Game art, fetched once: the same HTTPS stack as Rosie's store (rustls, certificates verified).

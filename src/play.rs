@@ -1236,7 +1236,14 @@ impl Show {
         if *self.send.sender().pace() != pace {
             self.send.sender().set_pace(pace);
         }
-        self.send.set_options(options());
+        // A top-up where the display has one now (eros's driver, with its `top_up`
+        // setting on): what stands is driven the rest of the way to black or white
+        // while the picture moves, with the display's own times.
+        let top_up = tusche_rosie::top_up(cx);
+        self.send.set_options(Options {
+            top_up,
+            ..options()
+        });
         let width = self.canvas.width as usize;
         let area = self.shown_area();
         self.send
